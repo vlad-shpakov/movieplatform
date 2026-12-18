@@ -1,0 +1,13 @@
+# Configuration de la base de donnees
+/Includes/database.php
+
+
+# Configuration locale
+.vscode/
+.env
+
+# Fichiers temporaires
+*.log
+*.tmp
+Thumbs.db
+.DS_Store
